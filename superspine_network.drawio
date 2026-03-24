@@ -1,0 +1,650 @@
+<mxfile host="Drawpyo" modified="2026-03-24T01:43:02" agent="Python 3.12, Drawpyo 0.23" version="21.6.5" type="device">
+  <diagram name="Overview" id="2680493639584">
+    <mxGraphModel dx="2037" dy="830" grid="1" gridSize="10" guides="1" toolTips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Superspine-1
+10.0.0.1/32" id="2680485410288" tags="superspines" tooltip="Hostname: ss1.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.1/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="780" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Superspine-2
+10.0.0.2/32" id="2680494878032" tags="superspines" tooltip="Hostname: ss2.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.2/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="960" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="AS65001 — 10.1.0.0/24" id="2680494878992" tags="autonomous-systems">
+<mxCell style="whiteSpace=wrap;rounded=1;fillColor=none;strokeColor=#999999;dashed=1;dashPattern=6 4;fontSize=11;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+  <mxGeometry x="98" y="340" width="380" height="280" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="AS65002 — 10.2.0.0/24" id="2680494879088" tags="autonomous-systems">
+<mxCell style="whiteSpace=wrap;rounded=1;fillColor=none;strokeColor=#999999;dashed=1;dashPattern=6 4;fontSize=11;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+  <mxGeometry x="506" y="340" width="380" height="280" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="AS65003 — 10.3.0.0/24" id="2680494879280" tags="autonomous-systems">
+<mxCell style="whiteSpace=wrap;rounded=1;fillColor=none;strokeColor=#999999;dashed=1;dashPattern=6 4;fontSize=11;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+  <mxGeometry x="914" y="340" width="380" height="280" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="AS65004 — 10.4.0.0/24" id="2680494877168" tags="autonomous-systems">
+<mxCell style="whiteSpace=wrap;rounded=1;fillColor=none;strokeColor=#999999;dashed=1;dashPattern=6 4;fontSize=11;fontStyle=1;verticalAlign=top;" vertex="1" parent="1">
+  <mxGeometry x="1322" y="340" width="380" height="280" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Spine-1A
+10.1.1.1/32" id="2680494881008" tags="spines" tooltip="Hostname: spine-1a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.1.1.1/32&#xa;Mgmt: 192.168.255.10/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="214" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680494882256" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680494881008" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680494881152" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680494881008" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-1B
+10.1.1.3/32" id="2680494882544" tags="spines" tooltip="Hostname: spine-1b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.1.1.3/32&#xa;Mgmt: 192.168.255.11/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="302" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680485406352" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680494882544" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495128656" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680494882544" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-1A
+10.1.2.1/32" id="2680495129424" tags="leaves" tooltip="Hostname: leaf-1a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.1.2.1/32&#xa;Mgmt: 192.168.255.20/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="178" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495130048" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494881008" target="2680495129424" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495130864" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494882544" target="2680495129424" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-1B
+10.1.2.2/32" id="2680495129904" tags="leaves" tooltip="Hostname: leaf-1b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.1.2.2/32&#xa;Mgmt: 192.168.255.21/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="338" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495131584" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494881008" target="2680495129904" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495132064" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494882544" target="2680495129904" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-2A
+10.2.1.1/32" id="2680485397472" tags="spines" tooltip="Hostname: spine-2a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.2.1.1/32&#xa;Mgmt: 192.168.255.12/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="622" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495133072" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680485397472" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495132592" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680485397472" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-2B
+10.2.1.3/32" id="2680495133936" tags="spines" tooltip="Hostname: spine-2b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.2.1.3/32&#xa;Mgmt: 192.168.255.13/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="710" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495134176" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680495133936" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495133648" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680495133936" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-2A
+10.2.2.1/32" id="2680495135520" tags="leaves" tooltip="Hostname: leaf-2a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.2.2.1/32&#xa;Mgmt: 192.168.255.22/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="586" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495135904" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680485397472" target="2680495135520" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495136288" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495133936" target="2680495135520" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-2B
+10.2.2.2/32" id="2680495135376" tags="leaves" tooltip="Hostname: leaf-2b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.2.2.2/32&#xa;Mgmt: 192.168.255.23/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="746" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495137536" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680485397472" target="2680495135376" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495138112" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495133936" target="2680495135376" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-3A
+10.3.1.1/32" id="2680495137152" tags="spines" tooltip="Hostname: spine-3a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.3.1.1/32&#xa;Mgmt: 192.168.255.14/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1030" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495135232" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680495137152" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495139840" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680495137152" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-3B
+10.3.1.3/32" id="2680495139504" tags="spines" tooltip="Hostname: spine-3b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.3.1.3/32&#xa;Mgmt: 192.168.255.15/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1118" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495140272" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680495139504" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495140176" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680495139504" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-3A
+10.3.2.1/32" id="2680495141184" tags="leaves" tooltip="Hostname: leaf-3a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.3.2.1/32&#xa;Mgmt: 192.168.255.24/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="994" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495141712" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495137152" target="2680495141184" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495142432" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495139504" target="2680495141184" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-3B
+10.3.2.2/32" id="2680495142000" tags="leaves" tooltip="Hostname: leaf-3b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.3.2.2/32&#xa;Mgmt: 192.168.255.25/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1154" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680494881632" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495137152" target="2680495142000" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495143296" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495139504" target="2680495142000" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-4A
+10.4.1.1/32" id="2680494879184" tags="spines" tooltip="Hostname: spine-4a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.4.1.1/32&#xa;Mgmt: 192.168.255.16/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1438" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495144016" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680494879184" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495144112" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680494879184" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-4B
+10.4.1.3/32" id="2680495141376" tags="spines" tooltip="Hostname: spine-4b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.4.1.3/32&#xa;Mgmt: 192.168.255.17/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1526" y="370" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495013968" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680485410288" target="2680495141376" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495014304" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680494878032" target="2680495141376" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-4A
+10.4.2.1/32" id="2680495015024" tags="leaves" tooltip="Hostname: leaf-4a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.4.2.1/32&#xa;Mgmt: 192.168.255.26/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1402" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495015456" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494879184" target="2680495015024" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495016128" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495141376" target="2680495015024" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-4B
+10.4.2.2/32" id="2680495015888" tags="leaves" tooltip="Hostname: leaf-4b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.4.2.2/32&#xa;Mgmt: 192.168.255.27/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="1562" y="510" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495016944" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680494879184" target="2680495015888" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495016368" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495141376" target="2680495015888" value="">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="AS65001" id="2680495142912">
+    <mxGraphModel dx="2037" dy="830" grid="1" gridSize="10" guides="1" toolTips="1" connect="1" arrows="1" fold="1" page="2" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Superspine-1
+10.0.0.1/32" id="2680495017664" tags="superspines" tooltip="Hostname: ss1.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.1/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="220" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Superspine-2
+10.0.0.2/32" id="2680495018096" tags="superspines" tooltip="Hostname: ss2.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.2/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="620" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Spine-1A
+10.1.1.1/32" id="2680495019200" tags="spines" tooltip="Hostname: spine-1a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.1.1.1/32&#xa;Mgmt: 192.168.255.10/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495020112" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495017664" target="2680495019200" value="Ethernet1/49 ↔ Ethernet1/1&#xa;10.100.1.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495020688" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495018096" target="2680495019200" value="Ethernet1/50 ↔ Ethernet1/1&#xa;10.100.2.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-1B
+10.1.1.3/32" id="2680495019968" tags="spines" tooltip="Hostname: spine-1b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.1.1.3/32&#xa;Mgmt: 192.168.255.11/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495021072" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495017664" target="2680495019968" value="Ethernet1/49 ↔ Ethernet1/2&#xa;10.100.1.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495021600" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495018096" target="2680495019968" value="Ethernet1/50 ↔ Ethernet1/2&#xa;10.100.2.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-1A
+10.1.2.1/32" id="2680495021504" tags="leaves" tooltip="Hostname: leaf-1a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.1.2.1/32&#xa;Mgmt: 192.168.255.20/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495024336" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495019200" target="2680495021504" value="Ethernet1/49 ↔ Ethernet1/1&#xa;10.1.3.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495022704" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495019968" target="2680495021504" value="Ethernet1/50 ↔ Ethernet1/1&#xa;10.1.3.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-1B
+10.1.2.2/32" id="2680495022896" tags="leaves" tooltip="Hostname: leaf-1b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.1.2.2/32&#xa;Mgmt: 192.168.255.21/24&#xa;ASN: AS65001">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495027408" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495019200" target="2680495022896" value="Ethernet1/49 ↔ Ethernet1/2&#xa;10.1.3.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495024432" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495019968" target="2680495022896" value="Ethernet1/50 ↔ Ethernet1/2&#xa;10.1.3.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-1A-1
+10.1.10.1/24" id="2680495024912" tags="servers" tooltip="IP: 10.1.10.1/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="230" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495025152" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495021504" target="2680495024912" value="eth0 ↔ Ethernet1/1&#xa;10.1.10.1/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-1A-2
+10.1.10.2/24" id="2680495024240" tags="servers" tooltip="IP: 10.1.10.2/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="330" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495026592" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495021504" target="2680495024240" value="eth0 ↔ Ethernet1/2&#xa;10.1.10.2/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-1B-1
+10.1.10.3/24" id="2680495026016" tags="servers" tooltip="IP: 10.1.10.3/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="510" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680493852288" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495022896" target="2680495026016" value="eth0 ↔ Ethernet1/1&#xa;10.1.10.3/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-1B-2
+10.1.10.4/24" id="2680495027504" tags="servers" tooltip="IP: 10.1.10.4/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="610" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495028512" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495022896" target="2680495027504" value="eth0 ↔ Ethernet1/2&#xa;10.1.10.4/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="AS65002" id="2680495029328">
+    <mxGraphModel dx="2037" dy="830" grid="1" gridSize="10" guides="1" toolTips="1" connect="1" arrows="1" fold="1" page="3" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Superspine-1
+10.0.0.1/32" id="2680495028704" tags="superspines" tooltip="Hostname: ss1.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.1/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="220" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Superspine-2
+10.0.0.2/32" id="2680495029616" tags="superspines" tooltip="Hostname: ss2.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.2/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="620" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Spine-2A
+10.2.1.1/32" id="2680495029136" tags="spines" tooltip="Hostname: spine-2a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.2.1.1/32&#xa;Mgmt: 192.168.255.12/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495210960" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495028704" target="2680495029136" value="Ethernet1/49 ↔ Ethernet1/3&#xa;10.100.1.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495211056" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495029616" target="2680495029136" value="Ethernet1/50 ↔ Ethernet1/3&#xa;10.100.2.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-2B
+10.2.1.3/32" id="2680495210864" tags="spines" tooltip="Hostname: spine-2b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.2.1.3/32&#xa;Mgmt: 192.168.255.13/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495211872" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495028704" target="2680495210864" value="Ethernet1/49 ↔ Ethernet1/4&#xa;10.100.1.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495212592" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495029616" target="2680495210864" value="Ethernet1/50 ↔ Ethernet1/4&#xa;10.100.2.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-2A
+10.2.2.1/32" id="2680495212400" tags="leaves" tooltip="Hostname: leaf-2a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.2.2.1/32&#xa;Mgmt: 192.168.255.22/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495214224" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495029136" target="2680495212400" value="Ethernet1/49 ↔ Ethernet1/1&#xa;10.2.3.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495213984" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495210864" target="2680495212400" value="Ethernet1/50 ↔ Ethernet1/1&#xa;10.2.3.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-2B
+10.2.2.2/32" id="2680495213504" tags="leaves" tooltip="Hostname: leaf-2b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.2.2.2/32&#xa;Mgmt: 192.168.255.23/24&#xa;ASN: AS65002">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495215280" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495029136" target="2680495213504" value="Ethernet1/49 ↔ Ethernet1/2&#xa;10.2.3.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495215568" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495210864" target="2680495213504" value="Ethernet1/50 ↔ Ethernet1/2&#xa;10.2.3.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-2A-1
+10.2.10.1/24" id="2680495214512" tags="servers" tooltip="IP: 10.2.10.1/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="230" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495215904" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495212400" target="2680495214512" value="eth0 ↔ Ethernet1/1&#xa;10.2.10.1/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-2A-2
+10.2.10.2/24" id="2680495216048" tags="servers" tooltip="IP: 10.2.10.2/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="330" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495217296" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495212400" target="2680495216048" value="eth0 ↔ Ethernet1/2&#xa;10.2.10.2/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-2B-1
+10.2.10.3/24" id="2680495216816" tags="servers" tooltip="IP: 10.2.10.3/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="510" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495218112" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495213504" target="2680495216816" value="eth0 ↔ Ethernet1/1&#xa;10.2.10.3/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-2B-2
+10.2.10.4/24" id="2680495218304" tags="servers" tooltip="IP: 10.2.10.4/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="610" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680493646016" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495213504" target="2680495218304" value="eth0 ↔ Ethernet1/2&#xa;10.2.10.4/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="AS65003" id="2680495219408">
+    <mxGraphModel dx="2037" dy="830" grid="1" gridSize="10" guides="1" toolTips="1" connect="1" arrows="1" fold="1" page="4" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Superspine-1
+10.0.0.1/32" id="2680495219984" tags="superspines" tooltip="Hostname: ss1.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.1/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="220" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Superspine-2
+10.0.0.2/32" id="2680495220176" tags="superspines" tooltip="Hostname: ss2.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.2/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="620" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Spine-3A
+10.3.1.1/32" id="2680495220608" tags="spines" tooltip="Hostname: spine-3a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.3.1.1/32&#xa;Mgmt: 192.168.255.14/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495221760" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495219984" target="2680495220608" value="Ethernet1/49 ↔ Ethernet1/5&#xa;10.100.1.8/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495222384" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495220176" target="2680495220608" value="Ethernet1/50 ↔ Ethernet1/5&#xa;10.100.2.8/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-3B
+10.3.1.3/32" id="2680495220896" tags="spines" tooltip="Hostname: spine-3b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.3.1.3/32&#xa;Mgmt: 192.168.255.15/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495223344" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495219984" target="2680495220896" value="Ethernet1/49 ↔ Ethernet1/6&#xa;10.100.1.10/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495223824" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495220176" target="2680495220896" value="Ethernet1/50 ↔ Ethernet1/6&#xa;10.100.2.10/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-3A
+10.3.2.1/32" id="2680495223152" tags="leaves" tooltip="Hostname: leaf-3a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.3.2.1/32&#xa;Mgmt: 192.168.255.24/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495224784" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495220608" target="2680495223152" value="Ethernet1/49 ↔ Ethernet1/1&#xa;10.3.3.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495224880" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495220896" target="2680495223152" value="Ethernet1/50 ↔ Ethernet1/1&#xa;10.3.3.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-3B
+10.3.2.2/32" id="2680495224496" tags="leaves" tooltip="Hostname: leaf-3b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.3.2.2/32&#xa;Mgmt: 192.168.255.25/24&#xa;ASN: AS65003">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495224304" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495220608" target="2680495224496" value="Ethernet1/49 ↔ Ethernet1/2&#xa;10.3.3.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680493294368" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495220896" target="2680495224496" value="Ethernet1/50 ↔ Ethernet1/2&#xa;10.3.3.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-3A-1
+10.3.10.1/24" id="2680495225936" tags="servers" tooltip="IP: 10.3.10.1/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="230" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680491622864" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495223152" target="2680495225936" value="eth0 ↔ Ethernet1/1&#xa;10.3.10.1/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-3A-2
+10.3.10.2/24" id="2680494997584" tags="servers" tooltip="IP: 10.3.10.2/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="330" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680494999264" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495223152" target="2680494997584" value="eth0 ↔ Ethernet1/2&#xa;10.3.10.2/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-3B-1
+10.3.10.3/24" id="2680494998688" tags="servers" tooltip="IP: 10.3.10.3/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="510" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680494999840" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495224496" target="2680494998688" value="eth0 ↔ Ethernet1/1&#xa;10.3.10.3/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-3B-2
+10.3.10.4/24" id="2680494999072" tags="servers" tooltip="IP: 10.3.10.4/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="610" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495000464" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495224496" target="2680494999072" value="eth0 ↔ Ethernet1/2&#xa;10.3.10.4/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="AS65004" id="2680495002096">
+    <mxGraphModel dx="2037" dy="830" grid="1" gridSize="10" guides="1" toolTips="1" connect="1" arrows="1" fold="1" page="5" pageScale="1" pageWidth="900" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="Superspine-1
+10.0.0.1/32" id="2680495000704" tags="superspines" tooltip="Hostname: ss1.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.1/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="220" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Superspine-2
+10.0.0.2/32" id="2680495001568" tags="superspines" tooltip="Hostname: ss2.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Mgmt: 192.168.255.2/24&#xa;ASN: 65000">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.routers.router;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="620" y="40" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <UserObject label="Spine-4A
+10.4.1.1/32" id="2680495002048" tags="spines" tooltip="Hostname: spine-4a.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.4.1.1/32&#xa;Mgmt: 192.168.255.16/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495003200" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495000704" target="2680495002048" value="Ethernet1/49 ↔ Ethernet1/7&#xa;10.100.1.12/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495004064" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495001568" target="2680495002048" value="Ethernet1/50 ↔ Ethernet1/7&#xa;10.100.2.12/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Spine-4B
+10.4.1.3/32" id="2680495003008" tags="spines" tooltip="Hostname: spine-4b.dc1.example.com&#xa;Model: Arista 7280CR3-96&#xa;Loopback0: 10.4.1.3/32&#xa;Mgmt: 192.168.255.17/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.layer_3_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="220" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495004352" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#1e4d78;" edge="1" parent="1" source="2680495000704" target="2680495003008" value="Ethernet1/49 ↔ Ethernet1/8&#xa;10.100.1.14/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680494998736" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#00897b;" edge="1" parent="1" source="2680495001568" target="2680495003008" value="Ethernet1/50 ↔ Ethernet1/8&#xa;10.100.2.14/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-4A
+10.4.2.1/32" id="2680495004832" tags="leaves" tooltip="Hostname: leaf-4a.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.4.2.1/32&#xa;Mgmt: 192.168.255.26/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="290" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495006800" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495002048" target="2680495004832" value="Ethernet1/49 ↔ Ethernet1/1&#xa;10.4.3.0/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495007088" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495003008" target="2680495004832" value="Ethernet1/50 ↔ Ethernet1/1&#xa;10.4.3.4/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Leaf-4B
+10.4.2.2/32" id="2680495006320" tags="leaves" tooltip="Hostname: leaf-4b.dc1.example.com&#xa;Model: Arista 7050CX3-32S&#xa;Loopback0: 10.4.2.2/32&#xa;Mgmt: 192.168.255.27/24&#xa;ASN: AS65004">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.switches.workgroup_switch;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="550" y="420" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495008384" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495002048" target="2680495006320" value="Ethernet1/49 ↔ Ethernet1/2&#xa;10.4.3.2/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <mxCell id="2680495007520" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#555555;" edge="1" parent="1" source="2680495003008" target="2680495006320" value="Ethernet1/50 ↔ Ethernet1/2&#xa;10.4.3.6/31">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-4A-1
+10.4.10.1/24" id="2680495008432" tags="servers" tooltip="IP: 10.4.10.1/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="230" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495008672" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495004832" target="2680495008432" value="eth0 ↔ Ethernet1/1&#xa;10.4.10.1/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-4A-2
+10.4.10.2/24" id="2680495008768" tags="servers" tooltip="IP: 10.4.10.2/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="330" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495009776" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495004832" target="2680495008768" value="eth0 ↔ Ethernet1/2&#xa;10.4.10.2/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-4B-1
+10.4.10.3/24" id="2680495010064" tags="servers" tooltip="IP: 10.4.10.3/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="510" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495011456" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495006320" target="2680495010064" value="eth0 ↔ Ethernet1/1&#xa;10.4.10.3/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+        <UserObject label="Server-4B-2
+10.4.10.4/24" id="2680495011072" tags="servers" tooltip="IP: 10.4.10.4/24">
+<mxCell style="whiteSpace=wrap;rounded=0;fillColor=#036897;strokeColor=#ffffff;sketch=0;dashed=0;shape=mxgraph.cisco.servers.standard_server;html=1;pointerEvents=1;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;" vertex="1" parent="1">
+  <mxGeometry x="610" y="620" width="60" height="60" as="geometry" />
+</mxCell>
+</UserObject>
+        <mxCell id="2680495011840" style="rounded=0;jettySize=auto;startArrow=none;endArrow=none;strokeColor=#999999;strokeWidth=1;" edge="1" parent="1" source="2680495006320" target="2680495011072" value="eth0 ↔ Ethernet1/2&#xa;10.4.10.4/24">
+  <mxGeometry relative="1" as="geometry" />
+</mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

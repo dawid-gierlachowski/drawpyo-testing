@@ -1,0 +1,55 @@
+output:
+  file_path: .                  # output directory (relative to working directory)
+  file_name: superspine_network.drawio
+
+pages:
+  overview: true
+  as_detail: true
+
+topology:
+  superspines: true
+
+layout:
+  overview:
+    canvas_width: 1800
+    canvas_height: 900
+    canvas_padding: 80      # horizontal margin on each side of the canvas
+    ss_width: 60            # superspine icon width  (square Cisco icon)
+    ss_height: 60           # superspine icon height
+    ss_gap: 120             # gap between the two superspine icons
+    ss_y: 40                # y position of the superspine row
+    pod_y: 340              # y position of the pod row (ignored when superspines: false)
+    pod_width: 380          # width of each pod container
+    pod_height: 280         # height of each pod container (must fit icons + labels below)
+    pod_gap: 28             # horizontal gap between pods
+    pod_top_padding: 30     # space inside pod above spines (leaves room for pod label)
+    spine_width: 60         # spine icon width
+    spine_height: 60        # spine icon height
+    leaf_width: 60          # leaf icon width
+    leaf_height: 60         # leaf icon height
+    leaf_gap: 100           # horizontal gap between the two leaf icons inside a pod
+    leaf_top_margin: 80     # vertical gap between top of spine icon and top of leaf icon (accommodates label below spine)
+
+  as_detail:
+    canvas_width: 900
+    canvas_height: 900      # used when superspines are shown
+    canvas_height_no_ss: 600  # used when superspines: false
+    ss_width: 60
+    ss_height: 60
+    ss_y: 40
+    ss_spread: 200          # horizontal distance from canvas centre to each superspine
+    spine_width: 60
+    spine_height: 60
+    spine_y: 220            # spine row y when superspines are shown
+    spine_y_no_ss: 60       # spine row y when superspines: false
+    spine_gap: 200          # gap between the two spine icons
+    leaf_width: 60
+    leaf_height: 60
+    leaf_gap: 200           # gap between the two leaf icons (matches spine_gap for aligned columns)
+    leaf_y: 420             # leaf row y when superspines are shown
+    leaf_y_no_ss: 220       # leaf row y when superspines: false
+    server_width: 60
+    server_height: 60
+    server_gap: 40          # gap between servers under the same leaf
+    server_y: 620           # server row y when superspines are shown
+    server_y_no_ss: 420     # server row y when superspines: false
